@@ -1,0 +1,26 @@
+{
+  "name": "orcushq/orcuspay-laravel",
+  "description": "Laravel SDK for Orcuspay.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "OrcusPay\\Laravel\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "OrcusPay\\Laravel\\OrcusPayServiceProvider"
+      ],
+      "aliases": {
+        "OrcusPay": "OrcusPay\\Laravel\\Facades\\OrcusPay"
+      }
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "orcushq/orcuspay-php": "^1.0"
+  }
+}
